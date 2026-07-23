@@ -1,0 +1,10 @@
+# 构建产物：可由 `node build-hub.js` 现场重建，无需入库
+index.html
+
+# 本地机器状态（含 memory 日志等），不随仓库迁移
+.workbuddy/
+
+# 通用
+node_modules/
+*.log
+.DS_Store

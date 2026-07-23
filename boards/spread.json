@@ -1,0 +1,16 @@
+{
+  "id": "spread",
+  "name": "风格扩散 · 上证-创业板",
+  "indices": ["sh000001", "sz399006"],
+  "formula": "a - b",
+  "years": 8,
+  "driftOptions": [50, 100, 127],
+  "cycleModel": {
+    "baseCenter": 550,
+    "baseYear": 2025,
+    "amplitude": 1600,
+    "upperExtreme": 1350,
+    "lowerExtreme": -250
+  },
+  "ranges": ["5y", "2y", "1y", "3m"]
+}
